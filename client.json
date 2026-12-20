@@ -1,0 +1,11 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/sg552/i863-cimd@main/client.json",
+  "client_name": "i863cimd",
+  "client_uri": "https://cdn.jsdelivr.net/gh/sg552/i863-cimd@main/client.json",
+  "redirect_uris": ["http://localhost:9999/cb"],
+  "grant_types": ["authorization_code", "client_credentials", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "application_type": "native",
+  "scope": "openid profile email offline_access"
+}
